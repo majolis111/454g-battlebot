@@ -20,3 +20,9 @@ The main goal of this project is to develop a compact, affordable, and powerful 
 
 ## Project Status
 🚧 Currently under development.
+
+## 3D Renders
+
+![BattleBot Front View](Screenshot%202026-12-28%20at%2018.17.48.png)
+
+![BattleBot Side View](Screenshot%202026-12-28%20at%2018.18.35.png)
