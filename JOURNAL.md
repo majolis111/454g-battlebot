@@ -3,7 +3,7 @@ title: "454 battlebot "
 github: "https://github.com/majolis111/454g-battlebot"
 description: "I'm building a 454g (1lb) antweight combat robot featuring a custom-made 4WD brushless drivetrain and an eggbeater-style vertical spinner.\n\nOne of the most interesting parts of this project is the drivetrain. I decided to build my own brushless gearmotors by combining 1105 drone motors with planetary gearboxes that I sourced from AliExpress.\n\nMy goal is to build a competitive and affordable combat robot while challenging myself to fit everything within the 454g weight limit. I also want to improve my mechanical engineering, CAD design, electronics, and manufacturing skills.\n\nI've already created the CAD models and rendered images, and I plan to document the entire building process, including assembly, testing, and future improvements."
 created_at: "2026-12-28"
-total_time: "44h"
+total_time: "24h"
 ---
 
 # December 28, 2026: Starting the design of my 454g BattleBot
@@ -19,7 +19,7 @@ I'm still in the early stages of the design, so there will probably be a lot of 
 
 ![](https://fabricate.hackclub-assets.com/27ec4e26dbb6ff60bea437e2e88f705810df19c2d2725f00274fd81fc96bcbad/image-jpeg/1lb%20rumanija.jpg)
 
-**Total time spent: 12h**
+**Total time spent: 8h**
 
 # December 28, 2026 (entry 2): Improving my BattleBot design in Fusion 360
 <!-- fabricate:entry 8340 -->
@@ -36,10 +36,10 @@ There are still a few things left to improve, but the design is slowly getting c
 ![](https://fabricate.hackclub-assets.com/c7874cc1aa96f51c9777986669ab4ac00809f74bbae5813320aee2567270c83b/image-jpeg/WhatsApp%20Image%202026-07-23%20at%2020.45.36.jpeg)
 ![](https://fabricate.hackclub-assets.com/1532d92767ac7310a4b62a21c1dd639a036686092cfffdfbdbc12dbb266791ff/image-jpeg/WhatsApp%20Image%202026-07-23%20at%2020.45.56.jpeg)
 
-**Total time spent: 10h**
+**Total time spent: 4h**
 
-# December 28, 2026 (entry 3): Building the first prototype of my BattleBot
-<!-- fabricate:entry 8341 -->
+# December 29, 2026: build my first prototipe
+<!-- fabricate:entry 8450 -->
 
 Today I built the first physical prototype of my 454g BattleBot based on my Fusion 360 design.
 
@@ -52,35 +52,34 @@ This is still an early prototype, so I expect to make more changes before manufa
 I'm really happy with the progress so far!
 ![](https://fabricate.hackclub-assets.com/34ecd6a8880ea80c1e7db3b38b6b34bdd6076a957ae6fe8f2551bd270631e020/image-jpeg/IMG_5016.jpg)
 
-**Total time spent: 13h**
+**Total time spent: 4h**
 
-# December 28, 2026 (entry 4): first time milling carbon fiber
-<!-- fabricate:entry 8343 -->
+# December 29, 2026 (entry 2): Fixing issues in my BattleBot design
+<!-- fabricate:entry 8451 -->
 
-![](https://fabricate.hackclub-assets.com/bef753dc5ecdfedcbdc765f142f9070c93124d4089ad99fd42553fcf664db712/image-jpeg/IMG_5020.jpg)
+Today I continued improving my BattleBot design in Fusion 360. After reviewing the first prototype, I noticed several issues with the overall assembly.
 
-Today I milled the carbon fiber parts for my 454g BattleBot. This was my first time ever using a milling machine, so the whole process took me much longer than I expected.
+I went back to the CAD model and corrected some design problems. I checked how the parts fit together, adjusted their positions and reviewed the assembly again.
 
-I had to learn how to set everything up, prepare the material and understand how the milling process works. Since I had no previous experience, I took my time to make sure everything was done correctly.
+The most challenging part was keeping the entire robot compact while leaving enough space for the electronics and other components. I spent quite a bit of time making adjustments and checking the updated model.
 
-It was quite challenging, but I learned a lot throughout the process. I'm really happy that I managed to turn my CAD designs into actual carbon fiber parts.
-
-**Total time spent: 3h**
-
-# December 28, 2026 (entry 5): 5-axis CNC milling and hardening the eggbeater
-<!-- fabricate:entry 8344 -->
-
-Today I worked on manufacturing the eggbeater weapon for my 454g BattleBot. This was one of the most challenging parts of the entire project so far.
-
-Due to the complex geometry of the eggbeater, machining it on a 5-axis CNC mill was quite difficult. Since I don't have much experience with 5-axis machining, I asked a friend from the university for help.
-
-We also hardened the finished part. The biggest challenge was preventing the eggbeater from warping or twisting during the heat treatment process. I was especially worried about this because even a small deformation could affect its balance and cause vibrations at high speeds.
-
-Fortunately, everything turned out really well, and we achieved a hardness of 45 on the Rockwell scale.
-
-I learned a lot about CNC machining, heat treatment and material properties throughout this process. I'm really happy with the final result and can't wait to install it on the robot!
-
-![](https://fabricate.hackclub-assets.com/bc23acf39692893d8099894af6eed2fbb74ccdbbcb819057c2af88140101b43d/image-jpeg/WhatsApp%20Image%202026-10-08%20at%2022.58.28.jpeg)
-![](https://fabricate.hackclub-assets.com/af2e528209487f9a430c65226d8fdcea3540c5ba299c822be72153b8cde9ebb4/image-jpeg/WhatsApp%20Image%202026-12-28%20at%2021.15.51.jpeg)
+I'm much happier with the current design. This process taught me how important prototyping is, because some problems only become obvious once you see the physical parts together.
+now it looks like this
+![](https://fabricate.hackclub-assets.com/1c1d915db2e0e2e7477ca0ee668afc3d7f7645f2f1046ff00f328b6e974e7457/image-png/Screenshot%202026-12-31%20at%2012.45.12.png)
 
 **Total time spent: 6h**
+
+# December 31, 2026: Improving the side armor of my BattleBot
+<!-- fabricate:entry 8648 -->
+
+Today I improved the side armor of my 454g BattleBot in Fusion 360.
+
+After reviewing the previous design, I felt that the side panels could be more durable. I revised their shape in CAD, and I think the updated version will hold up better against impacts.
+
+The main challenge is keeping the robot within the 454g weight limit while maintaining enough protection.
+
+I'm happy with the updated design. I'll need to test the physical parts to see how well they withstand impacts.
+
+![](https://fabricate.hackclub-assets.com/c25e16f156d19e996073356edd5f6dce4d412cf7a133ff5d73490321ef355f73/image-png/Screenshot%202026-12-31%20at%2012.48.39.png)
+
+**Total time spent: 2h**
